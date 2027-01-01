@@ -24,6 +24,7 @@ docs = [
   "mkdocs>=1.6",
   "mkdocs-material>=9.5",
   "pymdown-extensions>=10.0",
+  "playwright>=1.40",
 ]
 
 [build-system]
@@ -36,6 +37,9 @@ packages = ["src/wildfire_smoke"]
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["src"]
+markers = [
+  "docs: MkDocs strict build + Playwright search gates (requires uv sync --extra docs)",
+]
 
 [tool.ruff]
 line-length = 100

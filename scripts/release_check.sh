@@ -7,8 +7,8 @@ cd "${ROOT_DIR}"
 echo "==> release_check: ruff"
 uv run ruff check src tests
 
-echo "==> release_check: pytest"
-uv run pytest -q
+echo "==> release_check: pytest (host tests; docs search runs after docs-check)"
+uv run pytest -q -m "not docs"
 
 echo "==> release_check: Grafana dashboard JSON"
 python3 -m json.tool docker/grafana/dashboards/smoke-risk.json >/dev/null
@@ -81,6 +81,10 @@ test -f "${ROOT_DIR}/docs/stylesheets/extra.css"
 
 echo "==> release_check: MkDocs strict build (requires uv sync --extra docs)"
 make docs-check
+
+echo "==> release_check: docs search gate (Playwright + strict site)"
+uv run playwright install chromium
+uv run pytest tests/test_docs_search.py -q
 
 echo "==> release_check: runbook markdown paths"
 uv run python -c "

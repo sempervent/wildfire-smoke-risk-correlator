@@ -21,6 +21,9 @@ def test_mkdocs_and_site_layout_exists() -> None:
     for needle in (
         "getting-started.md",
         "user-guide/calibration.md",
+        "research/synthetic-map-timeline-example.md",
+        "research/exhibits/exhibit-county-risk-snapshot.geojson",
+        "research/exhibits/exhibit-timeline.csv",
         "operations/db-doctor.md",
         "reference/make-targets.md",
         "release/v1.1.0.md",

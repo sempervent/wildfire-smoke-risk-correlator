@@ -1,0 +1,63 @@
+{
+  "type": "FeatureCollection",
+  "properties": {
+    "title": "Wildfire smoke risk correlator — synthetic county snapshot",
+    "provenance": "Derived from tests/fixtures/census_minimal_counties.geojson geometries with illustrative risk_score fields for documentation only.",
+    "created_for": "docs/research/synthetic-map-timeline-example.md",
+    "crs": "EPSG:4326",
+    "non_claims": "Not live FIRMS/OpenAQ; not public-health guidance.",
+    "example_observed_at": "2026-05-09T18:30:00Z",
+    "model_version": "v5",
+    "risk_score_units": "dimensionless index 0-100"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "geoid": "47037",
+        "name": "Davidson County (minimal CI fixture)",
+        "risk_score": 61,
+        "risk_band": "high",
+        "window_start": "2026-05-09T12:00:00Z",
+        "window_end": "2026-05-09T18:30:00Z",
+        "data_status": "synthetic_exhibit"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-86.92, 36.08],
+            [-86.72, 36.08],
+            [-86.72, 36.28],
+            [-86.92, 36.28],
+            [-86.92, 36.08]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "geoid": "47189",
+        "name": "County 47189 (minimal CI fixture)",
+        "risk_score": 54,
+        "risk_band": "moderate",
+        "window_start": "2026-05-09T12:00:00Z",
+        "window_end": "2026-05-09T18:30:00Z",
+        "data_status": "synthetic_exhibit"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-87.52, 35.78],
+            [-87.32, 35.78],
+            [-87.32, 35.98],
+            [-87.52, 35.98],
+            [-87.52, 35.78]
+          ]
+        ]
+      }
+    }
+  ]
+}

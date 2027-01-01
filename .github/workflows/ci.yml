@@ -28,7 +28,7 @@ jobs:
         run: uv run ruff check src tests
 
       - name: Pytest
-        run: uv run pytest -q
+        run: uv run pytest -q -m "not docs"
 
   smoke-scripts:
     runs-on: ubuntu-latest
@@ -78,3 +78,9 @@ jobs:
 
       - name: MkDocs strict build
         run: make docs-check
+
+      - name: Install Playwright Chromium
+        run: uv run playwright install chromium
+
+      - name: Docs search gate (Playwright)
+        run: uv run pytest tests/test_docs_search.py -q

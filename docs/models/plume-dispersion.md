@@ -5,7 +5,7 @@ Smoke exposure in this repo combines **simple corridor plume heuristics** (`wind
 ## Where to read more
 
 - **[Risk models](../reference/risk-models.md)** — model versions, scoring bands, and honest limits.
-- **[Calibration and evaluation](../user-guide/calibration.md)** — comparing proxies to observations (engineering metrics only).
+- **[Calibrate smoke risk (workflow)](../user-guide/calibration.md)** — dispersion vs AQ evidence and observation evaluation (engineering metrics only).
 - **[Limitations](../reference/limitations.md)** — non-claims and scope.
 
 Operational touches: **[Live ingest](../user-guide/live-ingest.md)**, **[Dashboards](../user-guide/dashboards.md)**.

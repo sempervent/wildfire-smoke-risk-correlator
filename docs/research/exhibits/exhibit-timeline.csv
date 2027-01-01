@@ -1,0 +1,4 @@
+observed_at,geography_type,geoid,metric,value,units,source,notes
+2026-05-09T18:30:00Z,tract,47037015609,risk_observation,62.0,index,risk_observation_fixture,Calibration fixture proxy label; not ground truth
+2026-05-09T18:30:00Z,tract,47189030310,risk_observation,58.0,index,risk_observation_fixture,Calibration fixture proxy label; not ground truth
+2026-05-09T18:30:00Z,tract,47037015622,risk_observation,55.0,index,risk_observation_fixture,Calibration fixture proxy label; not ground truth

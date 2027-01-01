@@ -92,10 +92,15 @@ nav:
       - Dashboards: user-guide/dashboards.md
       - Calibration exports: user-guide/exports.md
       - Release check: operations/release-check.md
+  - Research:
+      - Synthetic map and timeline: research/synthetic-map-timeline-example.md
+      # Static exhibit assets (not separate nav pages):
+      # research/exhibits/exhibit-county-risk-snapshot.geojson
+      # research/exhibits/exhibit-timeline.csv
   - Models:
       - Risk models: reference/risk-models.md
       - Plume and dispersion: models/plume-dispersion.md
-      - Calibration and evaluation: user-guide/calibration.md
+      - Calibrate smoke risk workflow: user-guide/calibration.md
   - Reference:
       - Make targets: reference/make-targets.md
       - Environment variables: reference/environment.md
