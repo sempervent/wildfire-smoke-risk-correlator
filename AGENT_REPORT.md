@@ -19,7 +19,7 @@
 
 | Gate | Evidence |
 |------|----------|
-| **calibrate smoke risk** → calibration workflow top 3 | `tests/test_docs_search.py` (`pytest` pass); ranking snapshot in baseline `wave2/fumus/search-ranking-after.txt` |
+| **calibrate smoke risk** → calibration workflow top 3 | `tests/test_docs_search.py` (Playwright Material search; `docs` marker); evidence in `consolidatio/a07-fumus/` |
 | No-secrets demo documented | Linked from calibration workflow §1 (`user-guide/no-secrets-demo.md`) |
 | Maps/figures provenance | Exhibit front-matter + GeoJSON `properties` block |
 | Non-claims preserved | Warning admonitions on home, calibration, research pages |
@@ -30,6 +30,8 @@
 ```bash
 uv sync --extra dev --extra docs
 make docs-check
+uv run pytest -m "not docs" -q
+uv run playwright install chromium
 uv run pytest tests/test_docs_search.py tests/test_docs_release.py -q
 ```
 

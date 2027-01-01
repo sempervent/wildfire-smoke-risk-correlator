@@ -1,0 +1,5 @@
+query: calibrate smoke risk
+method: Playwright Material instant search
+
+/user-guide/calibration/
+/research/synthetic-map-timeline-example/
