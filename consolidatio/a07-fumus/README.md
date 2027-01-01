@@ -4,7 +4,7 @@ Branch: **`docs-portfolio-wave2-2027`**
 
 | File | Description |
 |------|-------------|
-| `pytest-docs.log` | `pytest -m "not docs"` + docs/search/release layout tests |
+| `pytest-docs.txt` | `pytest -m "not docs"` + docs/search/release layout tests |
 | `search-ranking-playwright-top12.txt` | Playwright Material search hits for **calibrate smoke risk** |
 
 CI boundary: **`lint-test`** runs **`pytest -m "not docs"`**; **`docs`** job runs **`make docs-check`** then **`tests/test_docs_search.py`**.
