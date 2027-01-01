@@ -24,8 +24,12 @@
     <p class="wf-card-desc">Bootstrap, Kafka/DLQ, dashboards, calibration exports.</p>
   </a>
   <a class="wf-card" href="user-guide/calibration/">
-    <p class="wf-card-title">Calibration</p>
-    <p class="wf-card-desc">Evaluation scaffolding — honest metrics, not validation claims.</p>
+    <p class="wf-card-title">Calibrate smoke risk</p>
+    <p class="wf-card-desc">Fixture workflow — evaluation scaffolding, not validation claims.</p>
+  </a>
+  <a class="wf-card" href="research/synthetic-map-timeline-example/">
+    <p class="wf-card-title">Map / timeline exhibit</p>
+    <p class="wf-card-desc">Synthetic geography example with provenance and units.</p>
   </a>
   <a class="wf-card" href="release/v1.1.0/">
     <p class="wf-card-title">Release notes</p>
@@ -48,6 +52,8 @@ Start with **[Quickstart](getting-started.md)** or the **[No-secrets demo](user-
 | Bring up Docker Compose and bootstrap DB | [Quickstart](getting-started.md), [Database bootstrap](operations/db-bootstrap.md) |
 | Ingest live data (bounded) | [Live ingest](user-guide/live-ingest.md) |
 | Inspect outputs / Grafana | [Dashboards](user-guide/dashboards.md) |
+| Calibrate smoke risk (fixtures) | [Calibrate smoke risk workflow](user-guide/calibration.md) |
+| Read map/timeline provenance | [Synthetic map and timeline](research/synthetic-map-timeline-example.md) |
 | Understand risk bands and models | [Risk models](reference/risk-models.md) |
 | Fix migration drift | [Troubleshooting](operations/troubleshooting.md), [Database doctor](operations/db-doctor.md) |
 

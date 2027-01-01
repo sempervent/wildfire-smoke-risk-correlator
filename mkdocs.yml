@@ -92,10 +92,12 @@ nav:
       - Dashboards: user-guide/dashboards.md
       - Calibration exports: user-guide/exports.md
       - Release check: operations/release-check.md
+  - Research:
+      - Synthetic map and timeline: research/synthetic-map-timeline-example.md
   - Models:
       - Risk models: reference/risk-models.md
       - Plume and dispersion: models/plume-dispersion.md
-      - Calibration and evaluation: user-guide/calibration.md
+      - Calibrate smoke risk workflow: user-guide/calibration.md
   - Reference:
       - Make targets: reference/make-targets.md
       - Environment variables: reference/environment.md
