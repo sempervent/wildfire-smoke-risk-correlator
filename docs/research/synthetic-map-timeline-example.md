@@ -15,7 +15,7 @@ This exhibit shows how to read **geography-linked smoke-risk outputs** with expl
 
 | Field | Value |
 |-------|--------|
-| **Repository revision** | Built from branch **`docs-portfolio-wave2-2027`** (see **`AGENT_REPORT.md`** at repo root for evidence stamp). |
+| **Documentation sources** | Exhibit files are checked in with this site under **`docs/research/exhibits/`**. |
 | **Geography source** | Synthetic minimal counties **`47037`**, **`47189`** — boxes in WGS84 (EPSG:4326). |
 | **Risk / observation stamps** | Example **`observed_at`**: `2026-05-09T18:30:00Z` (fixture JSONL). |
 | **Pipeline views (when DB is populated)** | **`analytics.v_latest_smoke_risk_county_geojson`**, **`analytics.v_latest_smoke_risk_tract_geojson`** — see **`sql/views/zzz_phase3_geojson_views.sql`**. |
